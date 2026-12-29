@@ -1,1 +1,8 @@
-{}
+{
+  "v": 1,
+  "seq": 3,
+  "bans": [
+    "5933678F4FC261C1"
+  ],
+  "sig": "MEUCIQDm0al2R853CEVwBRr68uk61nceQ3N8segdZWlq8kK0OQIgSIXay7CG9Quf8K8sWysuFYW+7rfs//GmjjPB1SIXvD0="
+}

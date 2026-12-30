@@ -1,9 +1,8 @@
 {
   "v": 1,
-  "seq": 4,
+  "seq": 6,
   "bans": [
-    "5933678F4FC261C1",
     "8CE018D7911E3AAA"
   ],
-  "sig": "MEUCIE7r2sBcdG4Z3p9afspu2ppU3Ex264az71jlxTPlCLPYAiEAhBTCgm6Tk8mPq0zP2ZrQ9FT+ZMLvoEoT2xbJGFnI6So="
+  "sig": "MEQCIGdPbQbE4n4/bTJzSKO8G78LkDcyQ0SGM5Pl5SQR/1igAiB9/qa8mSgJ+fWZntffdBKoycQwFYQ+T79+kB+CARXUFQ=="
 }
